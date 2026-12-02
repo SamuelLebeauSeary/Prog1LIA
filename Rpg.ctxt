@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=Rpg
+comment1.params=title\ ageRating\ quests
+comment1.target=Rpg(java.lang.String,\ int,\ int)
+numComments=2

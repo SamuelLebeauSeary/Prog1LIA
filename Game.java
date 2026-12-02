@@ -3,12 +3,19 @@ import java.util.HashSet;
 
 public class Game
 {
-    public HashSet<String> genre = new HashSet<>();
-    public HashSet<Integer> ageRating = new HashSet<>();
+    public String title;
+    public int ageRating;
     public HashSet<String> platform = new HashSet<>();
-    public Game(){
-        
+    public int rating;
+    
+    public Game(String title, int ageRating){
+        this.title = title;
+        this.ageRating = ageRating;
     }
+    public void printDetails(){
+        System.out.println(title + ": rated " + ageRating + "+");
+    }
+    //raf's work
     public void gameStart(){
         
     }

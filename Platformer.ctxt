@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Platformer
+comment1.params=title\ ageRating\ levels
+comment1.target=Platformer(java.lang.String,\ int,\ int)
+comment2.params=
+comment2.target=void\ printDetails()
+numComments=3
