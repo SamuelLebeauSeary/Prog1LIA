@@ -7,7 +7,7 @@ public class Rpg extends Game
         super(title, ageRating, rating, platformInput);
         this.quests = quests;
     }
-    public void printDetails(){
+    public static void printDetails(){
         System.out.println(title + ": rated " + rating + " for ages " + ageRating + "+");
     }
 }

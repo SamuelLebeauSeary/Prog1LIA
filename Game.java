@@ -2,11 +2,11 @@ import java.util.*;
 import java.util.HashSet;
 public class Game
 {
-    public String title;
-    public int ageRating;
-    public HashSet<String> platform = new HashSet<>();
+    public static String title;
+    public static int ageRating;
+    public static HashSet<String> platform = new HashSet<>();
     public static int rating;
-    public String platformText;
+    public static String platformText;
     public Game(String title, int ageRating, int rating, String platformInput){
         this.title = title;
         if (ageRating < 0){
@@ -33,7 +33,7 @@ public class Game
             System.out.println("Error : platform must include PC, Console, or PC and Console");
         }
     }
-    public void printDetails(){
+    public static void printDetails(){
         if (platform.contains("PC") && platform.contains("Console")){
             platformText = "PC and Console";
         }else if (platform.contains("PC")){
@@ -45,7 +45,7 @@ public class Game
         }
         System.out.println(title + ": rated " + rating + " for ages " + ageRating + ". Can be played on:" + platformText);
     }
-    public void gameRun(){
+    public static void gameRun(){
         System.out.println(title + " is running");
         GameLibrary.log.add(title);
     }

@@ -7,7 +7,7 @@ public class Platformer extends Game
         super(title, ageRating, rating, platformInput);
         this.levels = levels;
     }
-    public void printDetails(){
+    public static void printDetails(){
         System.out.println(title + ": rated " + rating + " for ages " + ageRating + "+");
     }
 }
