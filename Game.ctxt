@@ -1,7 +1,9 @@
 #BlueJ class context
-#Tue Dec 08 14:16:49 EST 2026
 comment0.target=Game
-comment1.params=title ageRating rating platformInput
-comment1.target=Game(java.lang.String, int, int, java.lang.String)
-comment2.target=void printDetails()
-numComments=3
+comment1.params=title\ ageRating\ rating\ platformInput
+comment1.target=Game(java.lang.String,\ int,\ int,\ java.lang.String)
+comment2.params=
+comment2.target=void\ printDetails()
+comment3.params=
+comment3.target=void\ gameRun()
+numComments=4

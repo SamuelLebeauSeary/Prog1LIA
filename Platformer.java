@@ -3,8 +3,8 @@ import java.util.*;
 public class Platformer extends Game
 {
     int levels;
-    public Platformer(String title, int ageRating, int levels, int rating){
-        super(title, ageRating, rating);
+    public Platformer(String title, int ageRating, int levels, int rating, String platformInput){
+        super(title, ageRating, rating, platformInput);
         this.levels = levels;
     }
     public void printDetails(){

@@ -1,7 +1,7 @@
 #BlueJ class context
 comment0.target=Rpg
-comment1.params=title\ ageRating\ quests\ rating
-comment1.target=Rpg(java.lang.String,\ int,\ int,\ int)
+comment1.params=title\ ageRating\ quests\ rating\ platformInput
+comment1.target=Rpg(java.lang.String,\ int,\ int,\ int,\ java.lang.String)
 comment2.params=
 comment2.target=void\ printDetails()
 numComments=3
