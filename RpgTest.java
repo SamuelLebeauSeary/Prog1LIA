@@ -1,4 +1,6 @@
-
+//Every comment is a note for you, Benjamin. 
+//Don't forget to delete them once you're done.
+//Use GameTest as an example
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.AfterEach;
@@ -13,30 +15,18 @@ import org.junit.jupiter.api.Test;
  */
 public class RpgTest
 {
-    /**
-     * Default constructor for test class RpgTest
-     */
     public RpgTest()
     {
     }
-
-    /**
-     * Sets up the test fixture.
-     *
-     * Called before every test case method.
-     */
     @BeforeEach
     public void setUp()
     {
+        //make a sample game using new Game(blabla);
     }
-
-    /**
-     * Tears down the test fixture.
-     *
-     * Called after every test case method.
-     */
     @AfterEach
     public void tearDown()
     {
     }
+    //make a function platformerPrintDetailsTest() 
+    //and make it run Platformer.printDetails();
 }
