@@ -1,6 +1,4 @@
-//Every comment is a note for you, Benjamin
-//Don't forget to delete them once you're done.
-//Use GameTest as an example
+
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.AfterEach;
@@ -12,18 +10,19 @@ public class PlatformerTest
     public PlatformerTest()
     {
         
-        setUp();
     }
     @BeforeEach
     public void setUp()
     {
-        //make a sample game using new Game(blabla);
+        new Platformer("HK", 12, 50, 10, "PC and Console");
     }
     @AfterEach
     public void tearDown()
     {
         
     }
-    //make a function platformerPrintDetailsTest() 
-    //and make it run Platformer.printDetails();
+    @Test
+    public void testPrintDetails(){
+        Platformer.printDetails();
+    }
 }

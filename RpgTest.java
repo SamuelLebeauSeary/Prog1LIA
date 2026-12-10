@@ -21,12 +21,14 @@ public class RpgTest
     @BeforeEach
     public void setUp()
     {
-        //make a sample game using new Game(blabla);
+        new Rpg("HK", 12, 150, 10, "PC and Console");    
     }
     @AfterEach
     public void tearDown()
     {
     }
-    //make a function platformerPrintDetailsTest() 
-    //and make it run Platformer.printDetails();
+    @Test
+    public void testPrintDetails(){
+        Rpg.printDetails();
+    }
 }
